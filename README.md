@@ -8,7 +8,7 @@ Konsep umum Cross-Validation:
 
 
 
-Metode Cross-Validation yang digunakan: K-Fold Cross-Validation
+Metode Cross-Validation yang digunakan: K-Fold Cross-Validation  
 Konsep K-Fold Cross-Validation:
 >-menentukan jumlah fold (k) untuk membagi seluruh dataset menjadi k bagian dengan ukuran yang sama.  
 >-melakukan data testing dan data training sebanyak k kali.  
